@@ -20,7 +20,7 @@ Claude never posts anything. The review comment is yours to write and post.
 
 | Pros | Cons and Risks |
 | --- | --- |
-| A voice keeps you attentive deep into a long diff, when reading silently has stopped working | It is easy to become complacent: to listen, say "next", and stop reviewing. The explanation is Claude's reading of the code, and it can be wrong. You are still the reviewer, and the review comment goes out under your name |
+| A voice keeps you attentive deep into a long diff, when reading silently has stopped working | It is easy to become complacent and end up listening, say "next", and stop reviewing. The explanation is Claude's reading of the code, and it can be wrong. You are still the reviewer, and the review comment goes out under your name |
 | Explanations make code in a less familiar language or framework quicker to follow | Hearing an explanation is not the same as reading the code. Read each line as it is explained, and do not accept a block you have not looked at |
 | The tracker shows that every changed line was covered | Covered means presented and acknowledged, not understood. The tracker cannot tell the difference |
 | Questions get answers backed by a run of the tests where possible | Answers given from reading alone can be wrong. Ask what an answer was checked against |
