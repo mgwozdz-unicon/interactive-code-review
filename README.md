@@ -1,4 +1,4 @@
-# Interactive code review
+# Interactive Code Review
 
 A skill for [Claude Code](https://claude.com/claude-code) that turns reviewing a pull request into a spoken, step-by-step walkthrough. You still read every changed line. Claude opens each change as a diff in VS Code, explains it aloud in a few plain sentences, answers your questions by checking the code or running the tests, and writes down the notes you decide on.
 
