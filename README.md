@@ -74,6 +74,19 @@ In Claude Code, from the folder that holds your checkout:
 
 The first time, Claude checks that speech works and asks where to keep review folders.
 
+## The files it creates
+
+Each PR gets a review folder. Claude's first reply links the files in it, so you can open them with a click. None of them is required reading, but two are worth keeping open while you review:
+
+| File | What it is |
+| --- | --- |
+| `review-progress.md` | The checklist of changed files with a percentage done. It updates after every block you acknowledge. Claude keeps it open on the left side of VS Code, with the diff on the right |
+| `review-notes.md` | Your notes, one section per file. Open it if you like to watch a note appear as you dictate it. It becomes the raw material for your review comment |
+| `pr-body.md`, `prior-reviews.md`, a ticket extract | The PR description, earlier reviews and comments, and the ticket's acceptance criteria, saved when the review was set up |
+| `before/` and `walkthrough/` | The "before" side of each diff and the tracker's own state. You do not need to open these |
+
+On macOS, Claude opens `review-progress.md` in the left editor group and each diff in the right one. On other systems, or when that step is skipped, do it by hand: VS Code opens a file in whichever editor group has your cursor, so split the editor, click into the left group, and open `review-progress.md` from the link.
+
 ## Make it yours
 
 `skills/interactive-code-review/preferences.md` holds the default style: how long an explanation is, how tests are presented, the editor layout. To change a default for yourself, create `~/.claude/interactive-code-review-preferences.md` and write your own version of the line there. During a walkthrough you can also say "note for next time" and Claude will offer to add it.
